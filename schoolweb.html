@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Public School - Using Class and ID</title>
+<style>
+    /* ============================================
+       CSS CONCEPTS - SIMPLE EXPLANATION
+       ============================================
+       
+       1. ID SELECTOR  ->  #id-name
+          - Used for ONE unique element only
+          - Example: #main-header, #about, #main-footer
+          - ID is like a person's Aadhaar number - unique!
+       
+       2. CLASS SELECTOR  ->  .class-name
+          - Used for MANY elements with same style
+          - Example: .nav-link, .section-title, .highlight-item
+          - Class is like a school uniform - many students wear same!
+       
+       3. ELEMENT SELECTOR  ->  h1, p, img
+          - Used for all elements of that type
+    */
+
+    /* ===== BODY - Element Selector ===== */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    /* ===== ID SELECTOR - #main-header =====
+       Only ONE header in the page, so we use ID */
+    #main-header {
+      background-color: #1e3a5f;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    /* ===== CLASS SELECTOR - .school-name =====
+       This class is used on the school name heading */
+    .school-name {
+      font-size: 36px;
+      margin: 0 0 10px 0;
+      color: #ffffff;
+    }
+
+    /* ===== CLASS SELECTOR - .tagline ===== */
+    .tagline {
+      font-size: 18px;
+      color: #f59e0b;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    /* ===== ID SELECTOR - #navbar =====
+       Only ONE navigation bar, so ID */
+    #navbar {
+      background-color: #2563eb;
+      text-align: center;
+      padding: 12px;
+    }
+
+    /* ===== CLASS SELECTOR - .nav-link =====
+       MANY links in navbar use same class */
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      margin: 0 5px;
+      border-radius: 20px;
+      display: inline-block;
+    }
+
+    /* .nav-link:hover = style when mouse comes over link */
+    .nav-link:hover {
+      background-color: #f59e0b;
+      color: #1e3a5f;
+    }
+
+    /* ===== ID SELECTOR - #main-content =====
+       Only ONE main container */
+    #main-content {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    /* ===== CLASS SELECTOR - .section =====
+       MANY sections on page use same class */
+    .section {
+      background-color: white;
+      padding: 30px;
+      margin-bottom: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ===== CLASS SELECTOR - .section-title =====
+       All h2 headings use this class */
+    .section-title {
+      color: #1e3a5f;
+      font-size: 26px;
+      border-bottom: 3px solid #f59e0b;
+      padding-bottom: 8px;
+      margin-top: 0;
+    }
+
+    /* ===== CLASS SELECTOR - .section-text =====
+       All paragraph texts use this class */
+    .section-text {
+      color: #444444;
+      font-size: 16px;
+    }
+
+    /* ===== CLASS SELECTOR - .highlight-list =====
+       List of highlights */
+    .highlight-list {
+      padding-left: 20px;
+    }
+
+    /* ===== CLASS SELECTOR - .highlight-item =====
+       MANY list items use same class */
+    .highlight-item {
+      background-color: #fef3c7;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      border-left: 4px solid #f59e0b;
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* ===== CLASS SELECTOR - .school-image =====
+       All school photos use this class */
+    .school-image {
+      width: 100%;
+      max-width: 700px;
+      border-radius: 10px;
+      display: block;
+      margin: 15px auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    /* ===== CLASS SELECTOR - .image-caption ===== */
+    .image-caption {
+      text-align: center;
+      color: #777777;
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    /* ===== CLASS SELECTOR - .stats-table ===== */
+    .stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    .stats-table th {
+      background-color: #1e3a5f;
+      color: white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    .stats-table td {
+      padding: 12px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .stats-table tr:hover {
+      background-color: #eff6ff;
+    }
+
+    /* ===== CLASS SELECTOR - .quote-box ===== */
+    .quote-box {
+      background-color: #eff6ff;
+      border-left: 5px solid #2563eb;
+      padding: 20px;
+      font-style: italic;
+      color: #1e3a5f;
+      border-radius: 0 10px 10px 0;
+    }
+
+    /* ===== CLASS SELECTOR - .contact-link ===== */
+    .contact-link {
+      color: #2563eb;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      color: #f59e0b;
+      text-decoration: underline;
+    }
+
+    /* ===== ID SELECTOR - #main-footer =====
+       Only ONE footer, so ID */
+    #main-footer {
+      background-color: #1e3a5f;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 30px;
+    }
+
+    /* ===== CLASS SELECTOR - .footer-text ===== */
+    .footer-text {
+      margin: 5px 0;
+      color: #cbd5e1;
+    }
+
+    /* ===== CLASS SELECTOR - .back-to-top ===== */
+    .back-to-top {
+      color: #f59e0b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* ===== ID SELECTOR - #gallery =====
+       Only ONE gallery section */
+    #gallery {
+      text-align: center;
+    }
+
+    /* Gallery images - using class + ID together */
+    #gallery .school-image {
+      width: 48%;
+      display: inline-block;
+      margin: 5px;
+    }
+
+    /* ===== Responsive for mobile ===== */
+    @media (max-width: 600px) {
+      .school-name { font-size: 26px; }
+      .section { padding: 20px; }
+      #gallery .school-image { width: 100%; }
+      .nav-link { padding: 6px 10px; font-size: 14px; }
+    }
+  </style>
+  
+</head>
+<body>
+
+  <!-- HEADER - Using ID -->
+  <header id="main-header">
+    <h1 class="school-name">Tharka High School</h1>
+    <p class="tagline">Learn - Grow - Lead</p>
+  </header>
+
+  <!-- NAVBAR - Using ID for nav, CLASS for links -->
+  <nav id="navbar">
+    <a class="nav-link" href="#about">About</a>
+    <a class="nav-link" href="#highlights">Highlights</a>
+    <a class="nav-link" href="#academics">Academics</a>
+    <a class="nav-link" href="#gallery">Gallery</a>
+    <a class="nav-link" href="#contact">Contact</a>
+  </nav>
+
+  <!-- MAIN CONTENT - Using ID -->
+  <main id="main-content">
+
+    <!-- ABOUT SECTION - Using ID + CLASS -->
+    <section id="about" class="section">
+      <h2 class="section-title">
+        <a href="https://tharkaschool.com" target="_blank">About Our School</a></h2>
+      <p class="section-text">
+        Tharka High School is dedicated to enhancing the thinking abilities of young minds through coding, technology, and innovative learning. Established in 2026, our school provides a modern learning environment spread across <b>4 acres of green landscapes</b>, with excellent facilities that encourage creativity, critical thinking, and practical knowledge. We inspire every student to explore their potential, develop future-ready skills, and become confident innovators.
+      </p>
+      <p class="section-text">
+        2026 marks the beginning of an exciting journey at Tharka High School – building a future-ready generation by enhancing young minds through coding, technology, creativity, and innovation, supported by modern learning facilities that inspire students to think beyond limits and turn ideas into reality.
+      </p>
+      <a href="https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_02.jpg" target="_blank">
+        <img class="school-image" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMjf-e96G5xxCE0qdRHoqSjEkMW3jBE5oKegPTY7mg63T1CZ4Gn78GeLNBK8G7XUAk3LGb9JpVnBXYm6JXvpv_kD50F7X0MYtzJJO8q8o31CCKtMZT1HM11eOdVOrqiFTsbcN38_bQUtQp=s1360-w1360-h1020-rw" alt="Students in classroom">
+      </a>
+      <p class="image-caption">Students learning in a smart classroom</p>
+    </section>
+
+    <!-- HIGHLIGHTS SECTION - Using ID + CLASS -->
+    <section id="highlights" class="section">
+      <h2 class="section-title">Highlights of the Year 2025-26</h2>
+      <p class="section-text">These are the moments our students, teachers and parents talk about the most:</p>
+
+      <ul class="highlight-list">
+        <li class="highlight-item"><strong>Record board results</strong> - 98% pass rate in Class X and 96% in Class XII.</li>
+        <li class="highlight-item"><strong>Smart classrooms</strong> - all 48 classrooms now have interactive panels.</li>
+        <li class="highlight-item"><strong>New STEM & Robotics Lab</strong> - 120 students built working robots.</li>
+        <li class="highlight-item"><strong>District champions</strong> - boys and girls relay teams won gold medals.</li>
+        <li class="highlight-item"><strong>Green Campus Drive</strong> - students planted 500 saplings.</li>
+      </ul>
+
+      <h3 class="section-title" style="font-size: 20px;">Highlights at a Glance</h3>
+      <table class="stats-table">
+        <tr>
+          <th>Area</th>
+          <th>Achievement</th>
+          <th>Number</th>
+        </tr>
+        <tr>
+          <td>Results</td>
+          <td>Students above 90%</td>
+          <td>42</td>
+        </tr>
+        <tr>
+          <td>Technology</td>
+          <td>Smart classrooms</td>
+          <td>48</td>
+        </tr>
+        <tr>
+          <td>Sports</td>
+          <td>District medals</td>
+          <td>17</td>
+        </tr>
+        <tr>
+          <td>Environment</td>
+          <td>Saplings planted</td>
+          <td>500</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ACADEMICS SECTION -->
+    <section id="academics" class="section">
+      <h2 class="section-title">Academic Highlights</h2>
+      <p class="section-text">Learning at Sunrise goes well beyond textbooks:</p>
+
+      <ul class="highlight-list">
+        <li class="highlight-item"><strong>Science</strong> - Science fair with 60 working models.</li>
+        <li class="highlight-item"><strong>Mathematics</strong> - Team finished second in mental maths championship.</li>
+        <li class="highlight-item"><strong>Languages</strong> - School magazine published two full issues.</li>
+        <li class="highlight-item"><strong>Arts & Music</strong> - New keyboard and tabla room opened.</li>
+      </ul>
+
+      <div class="quote-box">
+        "Education is the most powerful weapon which you can use to change the world."
+        <br><strong>- Nelson Mandela</strong>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION - Using ID -->
+    <section id="gallery" class="section">
+      <h2 class="section-title" style="text-align: left;">Photo Gallery</h2>
+      <p class="section-text" style="text-align: left;">Click any picture to open the full photo:</p>
+
+      <a href="https://commons.wikimedia.org/wiki/File:A_media_center-library_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County,_North_Carolina_06.jpg" target="_blank">
+        <img class="school-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/A_media_center-library_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_06.jpg/960px-A_media_center-library_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_06.jpg" alt="School Library">
+      </a>
+
+      <a href="https://commons.wikimedia.org/wiki/File:Welshpool_County_Schools%27_Boys%27_and_Girls%27_annual_sports_day_(1467451).jpg" target="_blank">
+        <img class="school-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Welshpool_County_Schools%27_Boys%27_and_Girls%27_annual_sports_day_%281467451%29.jpg/960px-Welshpool_County_Schools%27_Boys%27_and_Girls%27_annual_sports_day_%281467451%29.jpg" alt="Sports Day">
+      </a>
+
+      <p class="image-caption">Left: School Library | Right: Annual Sports Day</p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Admissions & Contact</h2>
+      <p class="section-text">Admissions for 2026-27 are now open for all classes.</p>
+
+      <ul class="highlight-list">
+        <li class="highlight-item"><strong>Address:</strong> Sunrise Public School, Main Road, Rāmachandrapuram, AP - 533255</li>
+        <li class="highlight-item"><strong>Phone:</strong> <a class="contact-link" href="tel:+919876543210">+91 98765 43210</a></li>
+        <li class="highlight-item"><strong>Email:</strong> <a class="contact-link" href="mailto:admissions@sunriseschool.example">admissions@sunriseschool.example</a></li>
+        <li class="highlight-item"><strong>Office Hours:</strong> Monday to Saturday, 9 AM - 4 PM</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER - Using ID + CLASS -->
+  <footer id="main-footer">
+    <p class="footer-text">&copy; 2026 Sunrise Public School, Rāmachandrapuram. All rights reserved.</p>
+    <p class="footer-text">Built with HTML, CSS, Class and ID attributes.</p>
+    <p><a class="back-to-top" href="#main-header">Back to Top ↑</a></p>
+  </footer>
+
+</body>
+</html>

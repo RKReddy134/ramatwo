@@ -1,0 +1,3 @@
+in border properties border-color,border-width only works with border-style if you don't specify the border-style then you can define the border-color, border-width properites not visible.
+
+
